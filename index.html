@@ -6,135 +6,213 @@
 <meta name="robots" content="noindex,nofollow">
 <title>ZIBÁ Estética Maldonado — Un lugar creado especialmente para ti</title>
 <style>
-:root{--negro:#14100e;--carbon:#211a16;--dorado:#c9a24b;--rosa:#e8a7bf;--rosa2:#f6dfe7;--verde:#3f5a44;--crema:#faf5ee;--texto:#2b211b}
+:root{--negro:#120e0c;--carbon:#1e1712;--dorado:#c9a24b;--dorado2:#e6c87a;--rosa:#f0a8c0;--rosa2:#f9e3ec;--verde:#33513c;--crema:#fbf6ef;--texto:#2b211b}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--texto);line-height:1.6}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--texto);line-height:1.6;padding-top:2.1rem}
 .banner{position:fixed;top:0;left:0;right:0;z-index:99;background:#7a1f1f;color:#fff;text-align:center;font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.45rem .5rem}
-header{margin-top:2.2rem;background:var(--negro);color:var(--crema);padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
-.logo{font-size:1.7rem;letter-spacing:.35em;color:#fff}
-.logo span{color:var(--dorado)}
-.logo small{display:block;font-size:.62rem;letter-spacing:.42em;color:var(--rosa);text-transform:uppercase}
-nav a{color:var(--rosa2);text-decoration:none;font-family:Arial,sans-serif;font-size:.82rem;margin-left:1.1rem;letter-spacing:.06em}
-.hero{background:radial-gradient(circle at 85% 15%,rgba(232,167,191,.35),transparent 45%),radial-gradient(circle at 10% 90%,rgba(63,90,68,.55),transparent 50%),var(--negro);color:var(--crema);padding:4.5rem 1.4rem 4rem;text-align:center;position:relative;overflow:hidden}
-.hero .flor{font-size:2.4rem;color:var(--rosa)}
-.hero h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:normal;font-style:italic;max-width:760px;margin:.8rem auto}
-.hero h1 b{color:var(--dorado);font-weight:normal}
-.hero p{font-family:Arial,sans-serif;color:var(--rosa2);max-width:560px;margin:0 auto 1.8rem;font-size:1rem}
-.btn{display:inline-block;background:var(--dorado);color:var(--negro);font-family:Arial,sans-serif;font-weight:bold;text-decoration:none;padding:.85rem 1.9rem;border-radius:999px;letter-spacing:.04em}
+header{background:var(--negro);color:var(--crema);padding:1rem 1.4rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
+.logo{font-size:1.8rem;letter-spacing:.4em;color:#fff;text-shadow:0 0 14px rgba(240,168,192,.75)}
+.logo small{display:block;font-size:.6rem;letter-spacing:.44em;color:var(--rosa);text-transform:uppercase;text-shadow:none}
+nav a{color:var(--rosa2);text-decoration:none;font-family:Arial,sans-serif;font-size:.82rem;margin-left:1.1rem}
+.hero{background:radial-gradient(circle at 88% 8%,rgba(240,168,192,.4),transparent 42%),radial-gradient(circle at 6% 95%,rgba(51,81,60,.65),transparent 52%),var(--negro);color:var(--crema);padding:4.2rem 1.4rem 3.6rem;text-align:center;position:relative;overflow:hidden}
+.hero .letras{font-size:clamp(3rem,11vw,5.6rem);letter-spacing:.34em;color:#fff;text-shadow:0 0 22px rgba(240,168,192,.9),0 0 46px rgba(201,162,75,.55);line-height:1.05}
+.hero .aniv{display:inline-block;margin-top:1.2rem;border:1px solid var(--dorado);color:var(--dorado2);border-radius:999px;padding:.35rem 1.1rem;font-family:Arial,sans-serif;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.hero h1{font-size:clamp(1.9rem,5.6vw,3.1rem);font-weight:normal;font-style:italic;max-width:760px;margin:1.1rem auto .7rem}
+.hero h1 b{color:var(--rosa);font-weight:normal}
+.hero p{font-family:Arial,sans-serif;color:var(--rosa2);max-width:580px;margin:0 auto 1.8rem}
+.btn{display:inline-block;background:var(--dorado);color:var(--negro);font-family:Arial,sans-serif;font-weight:bold;text-decoration:none;padding:.85rem 1.9rem;border-radius:999px}
 .btn.ghost{background:transparent;color:var(--crema);border:1px solid var(--rosa);margin-left:.6rem}
-.sello{display:inline-block;border:1px solid var(--dorado);color:var(--dorado);border-radius:999px;padding:.3rem 1rem;font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem}
-.marquee{background:var(--verde);color:#eef3ec;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;padding:.7rem 0;overflow:hidden;white-space:nowrap;text-align:center}
-section{max-width:1020px;margin:0 auto;padding:3.4rem 1.4rem}
+.marquee{background:var(--verde);color:#eef3ec;font-family:Arial,sans-serif;font-size:.84rem;letter-spacing:.2em;text-transform:uppercase;padding:.7rem .4rem;text-align:center}
+section{max-width:1040px;margin:0 auto;padding:3.4rem 1.4rem}
 h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:normal;font-style:italic;margin-bottom:.5rem}
 h2 span{color:var(--dorado)}
-.sub{font-family:Arial,sans-serif;color:#6d5b4f;margin-bottom:2rem;max-width:640px}
-.filosofia{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
-.filosofia div{background:#fff;border-top:3px solid var(--rosa);padding:1.6rem;border-radius:0 0 14px 14px;box-shadow:0 6px 22px rgba(43,33,27,.07)}
-.filosofia h3{font-style:italic;font-weight:normal;color:var(--verde);margin-bottom:.5rem}
-.filosofia p{font-family:Arial,sans-serif;font-size:.92rem;color:#55463c}
-.grupo{margin-bottom:2.6rem}
-.grupo h3{letter-spacing:.3em;text-transform:uppercase;font-family:Arial,sans-serif;font-size:.85rem;color:var(--verde);border-bottom:1px solid #e3d3c2;padding-bottom:.5rem;margin-bottom:1rem}
-.serv{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.85rem 0;border-bottom:1px dotted #d8c4ae;flex-wrap:wrap}
-.serv b{font-weight:normal;font-size:1.12rem}
-.serv small{display:block;font-family:Arial,sans-serif;color:#7a675a;font-size:.85rem}
-.serv a{font-family:Arial,sans-serif;font-size:.8rem;color:var(--verde);text-decoration:none;border:1px solid var(--verde);border-radius:999px;padding:.32rem .9rem;white-space:nowrap}
-.escena{background:var(--carbon);color:var(--crema);border-radius:20px;padding:2.6rem 1.8rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.6rem}
-.escena h3{color:var(--rosa);font-style:italic;font-weight:normal;margin-bottom:.4rem}
-.escena p{font-family:Arial,sans-serif;font-size:.92rem;color:#e8dccf}
-.escena .icono{font-size:1.9rem;color:var(--dorado)}
-.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
-.info div{background:#fff;padding:1.6rem;border-radius:14px;box-shadow:0 6px 22px rgba(43,33,27,.07)}
-.info h3{font-family:Arial,sans-serif;font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--dorado);margin-bottom:.6rem}
-.info p{font-family:Arial,sans-serif;font-size:.95rem}
-footer{background:var(--negro);color:#cbb9a6;text-align:center;padding:2.4rem 1.2rem;font-family:Arial,sans-serif;font-size:.85rem}
-footer .logo{margin-bottom:.6rem}
-.wa{position:fixed;bottom:1.1rem;right:1.1rem;z-index:98;background:#25d366;color:#fff;font-family:Arial,sans-serif;font-weight:bold;text-decoration:none;padding:.85rem 1.4rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.sub{font-family:Arial,sans-serif;color:#6d5b4f;margin-bottom:2rem;max-width:660px}
+.circulos{display:flex;gap:1.1rem;overflow-x:auto;padding:.4rem .2rem 1rem}
+.circulo{flex:0 0 auto;text-align:center;font-family:Arial,sans-serif;font-size:.74rem;color:#6d5b4f;width:86px}
+.circulo .aro{width:78px;height:78px;border-radius:50%;margin:0 auto .45rem;display:flex;align-items:center;justify-content:center;font-size:1.7rem;background:radial-gradient(circle at 35% 30%,#fff,var(--rosa2));border:3px solid var(--rosa);box-shadow:0 0 0 3px var(--crema),0 0 0 5px var(--dorado)}
+.elaine{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.6rem;align-items:stretch}
+.elaine .retrato{background:linear-gradient(160deg,var(--carbon),var(--negro));color:var(--crema);border-radius:20px;padding:2rem;text-align:center}
+.elaine .retrato .hola{font-size:2rem;font-style:italic;color:var(--rosa)}
+.elaine .retrato p{font-family:Arial,sans-serif;color:var(--rosa2);margin-top:.8rem;font-size:.95rem}
+.elaine .mision{background:#fff;border:1px solid #ead9c8;border-radius:20px;padding:2rem}
+.elaine .mision li{margin:.55rem 0 .55rem 1.2rem;font-family:Arial,sans-serif;font-size:.96rem}
+.antes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.cambio{background:#fff;border:1px solid #ead9c8;border-radius:18px;overflow:hidden}
+.cambio .mitad{padding:1.1rem 1.3rem;font-family:Arial,sans-serif;font-size:.93rem}
+.cambio .a{background:#efe9e2;color:#7a6a5e}
+.cambio .d{background:linear-gradient(120deg,var(--rosa2),#fff)}
+.cambio .tag{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--dorado);font-weight:bold}
+.cambio h3{font-style:italic;font-weight:normal;padding:1rem 1.3rem .2rem;font-size:1.25rem}
+.grupo{margin-bottom:2.4rem}
+.grupo h3{font-size:1.35rem;font-style:italic;font-weight:normal;border-bottom:2px solid var(--rosa);padding-bottom:.4rem;margin-bottom:1rem}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem}
+.item{background:#fff;border:1px solid #ead9c8;border-radius:14px;padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.item b{font-weight:normal;font-size:1.02rem}
+.item small{display:block;font-family:Arial,sans-serif;color:#8a7663;font-size:.78rem}
+.item a{flex:0 0 auto;background:var(--verde);color:#fff;font-family:Arial,sans-serif;font-size:.76rem;font-weight:bold;text-decoration:none;padding:.5rem .85rem;border-radius:999px}
+.espacio{background:var(--negro);color:var(--crema);border-radius:24px;padding:2.4rem}
+.espacio h2 span{color:var(--rosa)}
+.escenas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;margin-top:1.6rem}
+.escena{background:var(--carbon);border:1px solid #3a2c22;border-radius:16px;padding:1.4rem;text-align:center;font-family:Arial,sans-serif;font-size:.88rem;color:var(--rosa2)}
+.escena .icono{font-size:2.2rem;display:block;margin-bottom:.6rem}
+.escena b{color:#fff;display:block;font-family:Georgia,serif;font-style:italic;font-weight:normal;font-size:1.08rem;margin-bottom:.35rem}
+.neon{color:var(--rosa);text-shadow:0 0 12px rgba(240,168,192,.95)}
+.frases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.frases div{background:#fff;border-left:4px solid var(--dorado);border-radius:0 16px 16px 0;padding:1.5rem;font-style:italic;font-size:1.18rem}
+.frases small{display:block;margin-top:.7rem;font-family:Arial,sans-serif;font-style:normal;font-size:.78rem;color:#8a7663}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.info div{background:#fff;border:1px solid #ead9c8;border-radius:16px;padding:1.6rem;font-family:Arial,sans-serif;font-size:.95rem}
+.info b{font-family:Georgia,serif;font-style:italic;font-weight:normal;font-size:1.15rem;display:block;margin-bottom:.5rem}
+.info a{color:var(--verde);font-weight:bold}
+footer{background:var(--negro);color:var(--rosa2);text-align:center;padding:2.6rem 1.4rem;font-family:Arial,sans-serif;font-size:.88rem}
+footer .logo{font-size:1.4rem;margin-bottom:.6rem}
+.flotante{position:fixed;right:1rem;bottom:1rem;z-index:98;background:#25d366;color:#08351a;font-family:Arial,sans-serif;font-weight:bold;text-decoration:none;padding:.85rem 1.3rem;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(max-width:640px){nav{display:none}.btn.ghost{margin:.6rem 0 0}}
 </style>
 </head>
 <body>
 <div class="banner">Ensayo interno · no publicar · no enviar</div>
-
 <header>
-  <div class="logo">ZIB<span>Á</span><small>Estética Maldonado</small></div>
-  <nav><a href="#servicios">Servicios</a><a href="#espacio">El espacio</a><a href="#ubicacion">Ubicación</a></nav>
+  <div class="logo">ZIBÁ<small>Estética Maldonado</small></div>
+  <nav><a href="#elaine">Elaine</a><a href="#cambios">Cambios</a><a href="#servicios">Servicios</a><a href="#espacio">El espacio</a><a href="#ubicacion">Ubicación</a></nav>
 </header>
 
 <div class="hero">
-  <div class="flor">✿</div>
-  <div class="sello">Altos de la Laguna · Maldonado</div>
+  <div class="letras">ZIBÁ</div>
+  <span class="aniv">Diciembre · nuestro mes aniversario · 2 añitos</span>
   <h1>Un lugar creado <b>especialmente para ti</b></h1>
-  <p>Realza la mejor versión de ti. Mirada, piel, uñas y masajes en un mismo espacio, creado para mimarte.</p>
-  <a class="btn" href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20una%20cita">Agendar por WhatsApp</a>
+  <p>Realza la mejor versión de ti. Un espacio creado para mimarte en Altos de la Laguna, Maldonado — agenda abierta.</p>
+  <a class="btn" href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20un%20turno">Agendar por WhatsApp</a>
   <a class="btn ghost" href="#servicios">Ver servicios</a>
 </div>
-
-<div class="marquee">Microblading · Pestañas · Micropigmentación · Limpieza facial · Uñas · Masajes</div>
+<div class="marquee">Microblading · Pestañas · Micropigmentación · Uñas · Masajes · Plasma facial</div>
 
 <section>
-  <h2>Amamos <span>lo que hacemos</span></h2>
-  <p class="sub">Cada vez más amamos lo que hacemos. Nuestro objetivo es que aquí encuentres todo lo que estás buscando.</p>
-  <div class="filosofia">
-    <div><h3>Tu mirada, en detalle</h3><p>Microblading, extensiones de pestañas pelo a pelo y volumen brasilero, lifting y delineado de párpados. Septiembre florece tu mirada en ZIBÁ — y el resto del año también.</p></div>
-    <div><h3>Tu piel, cuidada</h3><p>Limpieza facial, dermaplaning, punta de diamante, radiofrecuencia y plasma rico en plaquetas facial para preparar la piel para el verano.</p></div>
-    <div><h3>Todo en un lugar</h3><p>Manicura, capping, soft gel, belleza de pies, masajes relajantes y tratamientos corporales. Seguimos cuidándote y mimándote.</p></div>
+  <h2>Como en su <span>Instagram</span></h2>
+  <p class="sub">@ziba.esteticamaldonado — los temas que ZIBÁ muestra cada semana, organizados en un solo lugar.</p>
+  <div class="circulos">
+    <div class="circulo"><div class="aro">👁️</div>Pestañas</div>
+    <div class="circulo"><div class="aro">✒️</div>Microblading</div>
+    <div class="circulo"><div class="aro">💋</div>Micropigmentación</div>
+    <div class="circulo"><div class="aro">💅</div>Uñas</div>
+    <div class="circulo"><div class="aro">🎁</div>Aniversario</div>
+    <div class="circulo"><div class="aro">🌿</div>El espacio</div>
+    <div class="circulo"><div class="aro">💆</div>Masajes</div>
+  </div>
+</section>
+
+<section id="elaine">
+  <h2>¡Hola! Soy <span>Elaine</span></h2>
+  <p class="sub">Directora de ZIBÁ Estética Maldonado.</p>
+  <div class="elaine">
+    <div class="retrato">
+      <div class="hola">“Hola, soy Elaine”</div>
+      <p>La cara detrás de ZIBÁ: te recibe en la recepción negra de letras iluminadas, con el Buda blanco y los certificados en la pared.</p>
+      <p>En diciembre conmemoramos nuestros 2 hermosos añitos como estética — y lo celebramos con regalos para nuestras clientas.</p>
+    </div>
+    <div class="mision">
+      <p style="font-family:Arial,sans-serif">Su misión, en sus palabras: ayudarte a cuidar tu cuerpo y realzar tu belleza natural, con tratamientos personalizados y efectivos.</p>
+      <ul>
+        <li>Rejuvenecimiento facial</li>
+        <li>Reducción de medidas</li>
+        <li>Cuidado de la piel</li>
+        <li>Tratamientos relajantes</li>
+        <li>Bienestar por dentro y por fuera</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="cambios">
+  <h2>Acompáñanos a ver <span>este cambio</span></h2>
+  <p class="sub">Los antes y después que ZIBÁ publica: mirada, cejas y uñas.</p>
+  <div class="antes">
+    <div class="cambio">
+      <h3>La mirada</h3>
+      <div class="mitad a"><span class="tag">Antes</span><br>Pestañas y cejas naturales, sin definición.</div>
+      <div class="mitad d"><span class="tag">Después</span><br>Extensiones 3D bien largas y microblading recién hecho. “Cada vez más amamos lo que hacemos.”</div>
+    </div>
+    <div class="cambio">
+      <h3>Todo comienza con un microblading</h3>
+      <div class="mitad a"><span class="tag">Antes</span><br>Cejas con huecos, mirada apagada.</div>
+      <div class="mitad d"><span class="tag">Después</span><br>Trazo a trazo con la pluma dorada, cepillo rosa al final: “una mirada marcante y unas cejas perfectas”.</div>
+    </div>
+    <div class="cambio">
+      <h3>Uñas</h3>
+      <div class="mitad a"><span class="tag">Antes</span><br>Uñas cortas y naturales.</div>
+      <div class="mitad d"><span class="tag">Después</span><br>Más largas y brillantes, francesa clásica con línea curva blanca sobre superficie holográfica.</div>
+    </div>
   </div>
 </section>
 
 <section id="servicios">
   <h2>Nuestros <span>servicios</span></h2>
-  <p class="sub">Especializados en imagen, cabello, cuerpo y cuidado de la piel. Valores a consultar por WhatsApp, según el servicio que elijas.</p>
+  <p class="sub">Especialistas en imagen, cabello, cuerpo y cuidado de la piel. Valores a consultar por WhatsApp — tocá el servicio y la conversación ya empieza con el turno pedido.</p>
 
-  <div class="grupo">
-    <h3>Mirada</h3>
-    <div class="serv"><div><b>Microblading de cejas</b><small>Definición pelo a pelo, resultado natural</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20microblading">Consultar</a></div>
-    <div class="serv"><div><b>Extensiones de pestañas</b><small>Pelo a pelo, volumen brasilero y 3D</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20extensiones%20de%20pesta%C3%B1as">Consultar</a></div>
-    <div class="serv"><div><b>Lifting de pestañas</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20lifting%20de%20pesta%C3%B1as">Consultar</a></div>
-    <div class="serv"><div><b>Micropigmentación de labios</b><small>Dermopigmentación con tono natural</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20micropigmentaci%C3%B3n%20de%20labios">Consultar</a></div>
-    <div class="serv"><div><b>Delineado de párpados</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20delineado%20de%20p%C3%A1rpados">Consultar</a></div>
-  </div>
+  <div class="grupo"><h3>La mirada</h3><div class="menu">
+    <div class="item"><div><b>Microblading de cejas</b><small>Anímate al cambio</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20microblading%20de%20cejas">Agendar</a></div>
+    <div class="item"><div><b>Extensiones de pestañas</b><small>Pelo a pelo · volumen brasilero · 3D</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20extensiones%20de%20pesta%C3%B1as">Agendar</a></div>
+    <div class="item"><div><b>Lifting de pestañas</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20lifting%20de%20pesta%C3%B1as">Agendar</a></div>
+    <div class="item"><div><b>Micropigmentación labial</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20consultar%20micropigmentaci%C3%B3n%20labial">Agendar</a></div>
+    <div class="item"><div><b>Delineado de párpados</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20consultar%20delineado%20de%20p%C3%A1rpados">Agendar</a></div>
+  </div></div>
 
-  <div class="grupo">
-    <h3>Piel</h3>
-    <div class="serv"><div><b>Limpieza facial</b><small>También limpieza profunda de espalda, personalizada</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20limpieza%20facial">Consultar</a></div>
-    <div class="serv"><div><b>Plasma rico en plaquetas facial</b><small>Regeneración, luminosidad y textura de la piel</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20plasma%20rico%20en%20plaquetas">Consultar</a></div>
-    <div class="serv"><div><b>Dermaplaning · Punta de diamante</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20dermaplaning">Consultar</a></div>
-    <div class="serv"><div><b>Radiofrecuencia facial y corporal</b><small>Aparatología facial y corporal, ozonoterapia</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20radiofrecuencia">Consultar</a></div>
-  </div>
+  <div class="grupo"><h3>La piel</h3><div class="menu">
+    <div class="item"><div><b>Limpieza facial y de espalda</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20limpieza%20facial">Agendar</a></div>
+    <div class="item"><div><b>Plasma rico en plaquetas facial</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20consultar%20plasma%20facial">Agendar</a></div>
+    <div class="item"><div><b>Dermaplaning</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20dermaplaning">Agendar</a></div>
+    <div class="item"><div><b>Punta de diamante</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20punta%20de%20diamante">Agendar</a></div>
+    <div class="item"><div><b>Radiofrecuencia facial y corporal</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20consultar%20radiofrecuencia">Agendar</a></div>
+    <div class="item"><div><b>Ozonoterapia</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20consultar%20ozonoterapia">Agendar</a></div>
+  </div></div>
 
-  <div class="grupo">
-    <h3>Uñas, pies y masajes</h3>
-    <div class="serv"><div><b>Manicura y esmaltado semipermanente</b><small>Capping y diseños en soft gel</small></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20manicura">Consultar</a></div>
-    <div class="serv"><div><b>Belleza de pies completa</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20belleza%20de%20pies">Consultar</a></div>
-    <div class="serv"><div><b>Masajes relajantes y descontracturantes</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20info%20sobre%20masajes">Consultar</a></div>
-  </div>
+  <div class="grupo"><h3>Uñas, pies y masajes</h3><div class="menu">
+    <div class="item"><div><b>Manicura y semipermanente</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20manicura">Agendar</a></div>
+    <div class="item"><div><b>Capping y soft gel</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20capping%20o%20soft%20gel">Agendar</a></div>
+    <div class="item"><div><b>Belleza de pies completa</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20belleza%20de%20pies">Agendar</a></div>
+    <div class="item"><div><b>Masajes relajantes y descontracturantes</b></div><a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20un%20masaje">Agendar</a></div>
+  </div></div>
 </section>
 
 <section id="espacio">
-  <h2>El <span>espacio</span></h2>
-  <p class="sub">Un espacio creado para mimarte, en Altos de la Laguna.</p>
-  <div class="escena">
-    <div><div class="icono">✿</div><h3>Recepción ZIBÁ</h3><p>Mostrador negro con las letras ZIBÁ iluminadas, un Buda blanco y plantas que reciben apenas entrás.</p></div>
-    <div><div class="icono">❋</div><h3>Rincón de espera</h3><p>Sillón oscuro bajo una pared de plantas, con el neón rosa de alas de mariposa encendido.</p></div>
-    <div><div class="icono">✦</div><h3>Estaciones de trabajo</h3><p>Espejos redondos retroiluminados, pared dorada con brillo y la pared de certificados del equipo.</p></div>
+  <div class="espacio">
+    <h2>El espacio, <span>tal como es</span></h2>
+    <p style="font-family:Arial,sans-serif;color:var(--rosa2)">Seguimos cuidándote y mimándote.</p>
+    <div class="escenas">
+      <div class="escena"><span class="icono">🖤</span><b>La recepción</b>Mostrador negro con las letras <span class="neon">ZIBÁ</span> iluminadas en blanco.</div>
+      <div class="escena"><span class="icono">🪷</span><b>El Buda blanco</b>Pequeño, sobre el mostrador, junto al bonsái y las plantas.</div>
+      <div class="escena"><span class="icono">🦋</span><b>La pared de plantas</b>Verde con flores rosas y el neón rosa de alas de mariposa.</div>
+      <div class="escena"><span class="icono">🏅</span><b>Los certificados</b>La pared de diplomas enmarcados detrás de la recepción.</div>
+      <div class="escena"><span class="icono">🪞</span><b>Espejos redondos</b>Y la pared dorada que aparece en sus fotos.</div>
+      <div class="escena"><span class="icono">🎁</span><b>Mes aniversario</b>Diciembre en ZIBÁ: muchos regalos para agradecer a sus clientas.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>En sus <span>palabras</span></h2>
+  <div class="frases">
+    <div>“Realza la mejor versión de ti”<small>Publicación de agenda abierta, octubre</small></div>
+    <div>“Un espacio creado para mimarte”<small>Estamos en Maldonado, Altos de la Laguna</small></div>
+    <div>“Cada vez más amamos lo que hacemos”<small>Después de un cambio de mirada</small></div>
+    <div>“Seguimos cuidándote y mimándote…”<small>Mes aniversario, diciembre</small></div>
   </div>
 </section>
 
 <section id="ubicacion">
-  <h2>Ubicación y <span>agenda</span></h2>
-  <p class="sub">Agenda abierta. Escribinos por WhatsApp y coordinamos tu cita.</p>
+  <h2>Ubicación y <span>turnos</span></h2>
   <div class="info">
-    <div><h3>Dónde estamos</h3><p>Altos de la Laguna 4H, Maldonado<br><small>A pasitos de Av. Lussich</small></p></div>
-    <div><h3>WhatsApp</h3><p>096 611 082<br>099 287 739</p></div>
-    <div><h3>Instagram</h3><p><a href="https://www.instagram.com/ziba.esteticamaldonado/" style="color:var(--verde)">@ziba.esteticamaldonado</a><br><small>1.826 seguidoras y seguidores</small></p></div>
+    <div><b>Dónde estamos</b>Altos de la Laguna 4H, Maldonado<br><a href="https://www.google.com/maps/search/ZIB%C3%81+Est%C3%A9tica+Maldonado+Altos+de+la+Laguna">Ver en Google Maps</a></div>
+    <div><b>Agenda abierta</b>Turnos por WhatsApp: <a href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20un%20turno">096 611 082</a><br>También: 099 287 739</div>
+    <div><b>Instagram</b><a href="https://www.instagram.com/ziba.esteticamaldonado/">@ziba.esteticamaldonado</a><br>Los cambios, las promos y el mes aniversario, ahí.</div>
   </div>
 </section>
 
 <footer>
-  <div class="logo">ZIB<span>Á</span></div>
+  <div class="logo">ZIBÁ</div>
   <p>Estética Maldonado · Altos de la Laguna 4H · 096 611 082</p>
-  <p style="margin-top:.8rem">Ensayo interno · no publicar · no enviar</p>
+  <p style="margin-top:.6rem">Ensayo interno · no publicar · no enviar</p>
 </footer>
-
-<a class="wa" href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20una%20cita">WhatsApp</a>
+<a class="flotante" href="https://wa.me/59896611082?text=Hola%20ZIB%C3%81%2C%20quiero%20agendar%20un%20turno">WhatsApp</a>
 </body>
 </html>
